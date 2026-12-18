@@ -1,0 +1,183 @@
+# pm-skills
+
+Reusable [Claude](https://claude.ai) skills for product management teams. They help Claude set outcomes, run discovery, write lean briefs, prioritize, plan roadmaps and review existing product docs, for any product, any company size and any tool. Every shared file is plain Markdown or CSV, so nothing depends on a particular issue tracker, analytics tool or wiki.
+
+The repository is a Claude Code **plugin marketplace**. Each plugin under `plugins/` is a group of related skills.
+
+## Plugins and skills
+
+### `product-management`
+
+| Skill | What it does | Added |
+|---|---|---|
+| [`product-outcomes`](plugins/product-management/skills/product-outcomes/SKILL.md) | Sets, rewrites, negotiates, tracks and reviews the outcomes a product team is accountable for: business vs product outcomes vs traction metrics, turning "build X by June" into a measurable behavior change, AARRR and HEART metrics, leading indicators, guardrails, learning vs performance goals, OKRs and commitments. Writes `product/outcomes.md`, includes a linter for it, and reviews existing goals read-only. | since v0.1.0 |
+
+Planned, in the order they will be added:
+
+| Skill | Will do |
+|---|---|
+| `product-strategy` | Vision, strategic intents, product principles and initiatives; a canvas for new products |
+| `customer-interviews` | Recruiting, story-based interviews, interview snapshots, reference-customer programs for B2B |
+| `opportunity-solution-tree` | Experience maps, the opportunity tree, comparing opportunities, ideation |
+| `assumption-testing` | Story maps, assumptions by type, choosing and running small tests with success criteria set first |
+| `product-brief` | Lean brief: opportunity assessment, customer letter, story map and user stories |
+| `backlog-prioritization` | Ranking by outcome and cost of delay; separating discovery work from delivery work |
+| `outcome-roadmap` | Roadmaps by outcome and theme with confidence levels, and commitments where needed |
+| `impact-review` | Measuring what a release changed and deciding what to do next |
+| `discovery-updates` | Showing stakeholders the evidence and decisions behind the work |
+| `product-review` | Read-only review of existing product docs and of a team's product practice |
+
+## How the skills work together
+
+Each skill can be used alone, but they follow the loop product teams work in, and they share files in a `product/` folder, so the output of one becomes the input of the next:
+
+```
+strategy → outcomes → interviews ⇄ opportunity tree → assumption testing → brief
+              ▲                                                            │
+              └── impact-review ◄── roadmap ◄── backlog prioritization ◄───┘
+discovery-updates and product-review work across all of them
+```
+
+```
+product/
+  strategy.md             ← product-strategy
+  outcomes.md             ← product-outcomes          (available)
+  interviews/             ← customer-interviews
+  opportunity-tree.md     ← opportunity-solution-tree
+  assumptions.csv, tests/ ← assumption-testing
+  briefs/                 ← product-brief
+  roadmap.md              ← outcome-roadmap
+  impact/                 ← impact-review
+```
+
+The folder can live in a code repository, a docs repository or a synced drive. If your team keeps docs somewhere else, tell Claude once and it will use that folder. If your goals or backlog live in a tool, paste or export them and the skills work from that.
+
+**Review modes are read-only.** When a skill reviews existing work (goals, roadmaps, briefs, backlogs), it reports findings and proposed rewrites and doesn't change your files unless you ask.
+
+Skills that include a small Python script (standard library only, Python 3.8+) let you run the same checks yourself or in CI:
+
+| Script | Does |
+|---|---|
+| `product-outcomes/scripts/outcomes_lint.py` | Checks an outcomes file: period, metric definitions, baselines, targets, learning goals with a review date, guardrails, output verbs, too many goals, dated commitments. `--json` for tools; exit code 1 on errors |
+
+## Install
+
+### Option 1: Claude Code plugin (recommended for teams)
+
+In a terminal:
+
+```bash
+claude plugin marketplace add aminerhanemi/pm-skills
+claude plugin install product-management@aminerhanemi-pm-skills
+```
+
+Or inside a Claude Code session:
+
+```
+/plugin marketplace add aminerhanemi/pm-skills
+/plugin install product-management@aminerhanemi-pm-skills
+```
+
+Check it loaded:
+
+```bash
+claude plugin list
+claude plugin details product-management
+```
+
+If you have no GitHub SSH key, set `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` in your environment first, so Claude Code clones over HTTPS.
+
+Get updates later (each release bumps the plugin `version`):
+
+```bash
+claude plugin update product-management@aminerhanemi-pm-skills
+```
+
+or, inside a session, `/plugin marketplace update aminerhanemi-pm-skills`. You can also turn on auto-update for the marketplace under **Marketplaces** in `/plugin`.
+
+**Share it with everyone working on a project.** Run this once in the project's folder and commit the `.claude/settings.json` it writes:
+
+```bash
+claude plugin marketplace add aminerhanemi/pm-skills --scope project
+```
+
+Teammates who trust the folder then get the marketplace registered automatically and can install the plugin from it.
+
+### Option 2: Copy a single skill into Claude Code
+
+Without the plugin system, copy a skill folder into one of these:
+
+- `~/.claude/skills/` (just you, in every project)
+- `<project>/.claude/skills/` (everyone working on that project; commit it)
+
+```bash
+git clone https://github.com/aminerhanemi/pm-skills.git
+cp -r pm-skills/plugins/product-management/skills/product-outcomes ~/.claude/skills/
+```
+
+### Option 3: Claude app (web, desktop)
+
+1. Zip the skill folder, so that the zip holds the `product-outcomes/` folder with `SKILL.md` inside:
+   ```bash
+   cd pm-skills/plugins/product-management/skills
+   zip -r product-outcomes.zip product-outcomes
+   ```
+2. In Claude, open the skills settings and upload the zip. Skills must be enabled for your account or organization.
+
+## Using the skills
+
+Skills load automatically when your request matches their description; you don't need to name them. In Claude Code, plugin skills can also be called directly, for example `/product-management:product-outcomes`.
+
+Example prompts:
+
+- *"Leadership wants us to 'launch team workspaces by June'. Help us turn that into an outcome we can be measured on, and write `product/outcomes.md`."*
+- *"Here's our activation funnel data. Which product outcome should our team own next quarter, and what guardrails do we need?"*
+- *"Prepare my goal-setting conversation with our VP: what we know, a realistic target range, and what a bigger target would need."*
+- *"Review these OKRs (pasted below). Don't change anything, just tell me what's wrong and how you'd rewrite each one."*
+- *"It's week 6: add this week's numbers to the check-ins and tell me if we're still on track."*
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Repository layout
+
+```
+.claude-plugin/marketplace.json           marketplace catalog
+plugins/
+  product-management/
+    .claude-plugin/plugin.json            plugin manifest
+    skills/
+      product-outcomes/
+        SKILL.md                          instructions Claude follows
+        references/                       loaded only when needed
+        templates/                        output templates
+        scripts/                          standard-library Python helpers
+```
+
+## Contributing
+
+1. Add or change a skill under `plugins/<plugin>/skills/<skill-name>/`. Keep `SKILL.md` procedural and short; move detail to `references/`.
+2. Keep skills tool-agnostic: no assumptions about a particular tracker, analytics product or document tool. Examples should cover different kinds of products (B2B, consumer, internal tools).
+3. Scripts use the Python standard library only. Test them on sample data before committing.
+4. Bump `version` in the plugin's `plugin.json` and add a CHANGELOG entry so installed copies pick up the change.
+5. If you have Claude Code, validate before pushing:
+   ```bash
+   claude plugin validate .
+   ```
+
+## Credits
+
+The skills are inspired by the ideas in three books:
+
+- *Escaping the Build Trap: How Effective Product Management Creates Real Value* by Melissa Perri (O'Reilly, 2018)
+- *INSPIRED: How to Create Tech Products Customers Love*, 2nd edition, by Marty Cagan (Wiley, 2018)
+- *Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value* by Teresa Torres (Product Talk, 2021)
+
+The metric frameworks mentioned in the skills come from their original authors: AARRR ("pirate metrics") from Dave McClure, and HEART from Kerry Rodden and colleagues at Google.
+
+The skills are written independently in our own words, with our own examples, and contain no text from the books; read the books for the full reasoning and stories. This project is not affiliated with the authors or the publishers.
+
+## License
+
+[MIT](LICENSE)

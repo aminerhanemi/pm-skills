@@ -1,0 +1,14 @@
+{
+  "name": "aminerhanemi-pm-skills",
+  "description": "Reusable, tool-agnostic Claude skills for product management teams",
+  "owner": {
+    "name": "aminerhanemi"
+  },
+  "plugins": [
+    {
+      "name": "product-management",
+      "source": "./plugins/product-management",
+      "description": "Skills for outcome-driven product work: outcomes, discovery, briefs, prioritization, roadmaps and reviews"
+    }
+  ]
+}
