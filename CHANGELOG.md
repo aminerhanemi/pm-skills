@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.17.0 (2026-12-19)
+
+New skill `product-creation-orchestrator` (our own adaptation): reads existing files first and asks only for missing information, a seven-stage model with exit evidence, a routing table from goals to skills (and which to skip), prerequisite checks, artifact contracts, cross-artifact consistency checks, conflict rules (stronger and newer evidence wins; values decisions go to the user), and the opportunity brief with a next most valuable action. `scripts/opportunity_status.py` infers the stage from the product folder, counts evidence labels per artifact and flags inconsistencies (refuted hypotheses still relied on, MVBP before validation, positioning without alternatives, later artifacts before earlier evidence).
+
 ## product-creation 0.16.0 (2026-12-19)
 
 New skill `mvbp-definition` (Aulet Steps 22–24): a readiness check against the validation report, an MVBP scoped by Aulet's three conditions (value, payment, feedback loop) with a scope test, MVBP vs MVP explained, delivery form and terms, adoption and payment metrics with thresholds set before launch (Aulet's "dogs eat the dog food" proof), the feedback loop, and a product plan into follow-on markets.

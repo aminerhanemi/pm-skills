@@ -44,6 +44,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`experiment-design`](plugins/product-creation/skills/experiment-design/SKILL.md) | Designs fair experiments for the riskiest hypotheses: a Test Card with audience, behavior metric, success and invalidation criteria set first, the cheapest suitable discovery or validation experiment from a library, and a sequence that builds evidence strength. |
 | [`experiment-evaluation`](plugins/product-creation/skills/experiment-evaluation/SKILL.md) | Evaluates experiments against the criteria set beforehand, rates evidence strength, writes Learning Cards, proposes assumption-map updates and decides persevere, pivot or kill; keeps a validation report (script checks the cards). |
 | [`mvbp-definition`](plugins/product-creation/skills/mvbp-definition/SKILL.md) | Scopes the minimum viable business product (customers get value, pay, and give feedback), sets adoption and payment metrics with go/no-go thresholds, plans the feedback loop and sketches the product plan beyond the beachhead. |
+| [`product-creation-orchestrator`](plugins/product-creation/skills/product-creation-orchestrator/SKILL.md) | Coordinates the skills: reads what exists, asks only for what's missing, determines the stage from evidence, runs only the needed skills in order, checks consistency across files, resolves conflicts and recommends the next action (status script included). |
 
 ## How the product-management skills work together
 
