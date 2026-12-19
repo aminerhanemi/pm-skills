@@ -24,7 +24,9 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 
 ### `product-creation`
 
-From idea to validated first product, coordinated by `product-creation-orchestrator`. Full catalog with inputs, outputs and sources: [plugins/product-creation/README.md](plugins/product-creation/README.md).
+From idea to validated first product, coordinated by `product-creation-orchestrator`. Full catalog with inputs, outputs and sources: [plugins/product-creation/README.md](plugins/product-creation/README.md). Workflow, dependency map, methodology mapping and an end-to-end example are in [plugins/product-creation/docs/](plugins/product-creation/docs/).
+
+Install it the same way as below, with `product-creation@aminerhanemi-pm-skills`.
 
 | Skill | What it does |
 |---|---|
@@ -177,6 +179,13 @@ Example prompts:
 - *"Draft this month's leadership update from the product folder."*
 - *"Review our PRDs and roadmap in `docs/` and tell me the three biggest problems. Don't change anything."*
 
+With `product-creation`:
+
+- *"I have an idea for software that cuts food waste in restaurants. Where do I start?"* (orchestrator)
+- *"Help me pick a beachhead market and size it bottom-up. Don't invent numbers; mark what we don't know."*
+- *"Write Mom Test questions for ops directors, then review these notes from my first three conversations."*
+- *"Draft our positioning and business model, map the riskiest assumptions and design the first three experiments."*
+
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).
@@ -194,6 +203,11 @@ plugins/
         references/                       loaded only when needed
         templates/                        output templates
         scripts/                          standard-library Python helpers
+  product-creation/
+    .claude-plugin/plugin.json
+    README.md                             skill catalog
+    docs/                                 workflow, dependency map, methodology mapping, example, QA
+    skills/<17 skills>/                   SKILL.md, references/, templates/, examples/, scripts/
 ```
 
 ## Contributing
@@ -209,15 +223,23 @@ plugins/
 
 ## Credits
 
-The skills are inspired by the ideas in three books:
+The `product-management` skills are inspired by the ideas in three books:
 
 - *Escaping the Build Trap: How Effective Product Management Creates Real Value* by Melissa Perri (O'Reilly, 2018)
 - *INSPIRED: How to Create Tech Products Customers Love*, 2nd edition, by Marty Cagan (Wiley, 2018)
 - *Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value* by Teresa Torres (Product Talk, 2021)
 
-The metric frameworks mentioned in the skills come from their original authors: AARRR ("pirate metrics") from Dave McClure, and HEART from Kerry Rodden and colleagues at Google.
+The `product-creation` skills are inspired by five more:
 
-The skills are written independently in our own words, with our own examples, and contain no text from the books; read the books for the full reasoning and stories. This project is not affiliated with the authors or the publishers.
+- *Disciplined Entrepreneurship: 24 Steps to a Successful Startup* (expanded and updated edition) by Bill Aulet (Wiley, 2024)
+- *The Mom Test* by Rob Fitzpatrick (2013)
+- *Good Strategy/Bad Strategy* by Richard Rumelt (Crown Business, 2011)
+- *Testing Business Ideas* by David J. Bland and Alexander Osterwalder (Wiley, 2019)
+- *Obviously Awesome* by April Dunford (Ambient Press, 2019)
+
+The Business Model Canvas and Value Proposition Canvas are by Alexander Osterwalder and Strategyzer. The metric frameworks mentioned in the skills come from their original authors: AARRR ("pirate metrics") from Dave McClure, and HEART from Kerry Rodden and colleagues at Google.
+
+The skills are written independently in our own words, with our own examples, and contain no text from the books; read the books for the full reasoning and stories. This project is not affiliated with any of the authors or publishers.
 
 ## License
 

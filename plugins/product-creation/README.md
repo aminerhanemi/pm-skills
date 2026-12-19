@@ -26,6 +26,16 @@ The skills put into practice the methods of five books (see [Credits](#credits))
 | [`mvbp-definition`](skills/mvbp-definition/SKILL.md) | MVBP scope, delivery form, price, success metrics, feedback loop, product plan | Key hypotheses tested; scoping an MVP or first release; an MVP has no paying customers | Value proposition, profile, business model, validation report | `product/mvbp.md` | Aulet, Steps 22–24 |
 | [`product-creation-orchestrator`](skills/product-creation-orchestrator/SKILL.md) | Intake, stage, skill routing, consistency, conflicts, next action, opportunity brief | A new product idea; "where do I start?", "what next?", "is this worth pursuing?"; returning to an idea | The idea; whatever is already in `product/` | `product/opportunity-brief.md`; `opportunity_status.py` report | Our adaptation, sequencing the five books' methods |
 
+## How the skills work together
+
+The orchestrator (`product-creation-orchestrator`) reads what exists, works out the stage (idea → beachhead → customer and problem evidenced → value and positioning → business model → key hypotheses tested → MVBP) and runs only the skills needed next.
+
+- [Workflow with decision points](docs/workflow.md)
+- [Skill dependency map](docs/dependency-map.md)
+- [Methodology mapping: each skill's book, framework and our adaptations](docs/methodology-mapping.md)
+- [End-to-end example (fictional)](docs/end-to-end-example.md)
+- [Quality assurance report](docs/qa-report.md)
+
 ## Shared files
 
 All skills read and write plain Markdown or CSV in a `product/` folder (or another folder the team chooses), so later skills never ask again for what earlier ones established. See [docs/artifacts.md](docs/artifacts.md).

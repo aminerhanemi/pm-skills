@@ -1,5 +1,16 @@
 # Changelog
 
+## product-creation 0.17.1 (2026-12-19)
+
+Documentation for the plugin:
+- `docs/workflow.md`: the product creation workflow with decision points (Mermaid).
+- `docs/dependency-map.md`: skill dependency diagram and what each skill consumes and produces.
+- `docs/artifacts.md`: the shared `product/` files and evidence labels.
+- `docs/methodology-mapping.md`: each skill mapped to its book, original framework and our adaptation, plus where frameworks differ (including overlaps with `product-management`).
+- `docs/end-to-end-example.md`: a fictional idea taken from intake to a final recommendation, with every number labelled hypothetical.
+- `docs/qa-report.md`: checks run, review against the brief, known limitations.
+- Plugin and root READMEs link the docs, add example prompts and credit all eight books.
+
 ## product-creation 0.17.0 (2026-12-19)
 
 New skill `product-creation-orchestrator` (our own adaptation): reads existing files first and asks only for missing information, a seven-stage model with exit evidence, a routing table from goals to skills (and which to skip), prerequisite checks, artifact contracts, cross-artifact consistency checks, conflict rules (stronger and newer evidence wins; values decisions go to the user), and the opportunity brief with a next most valuable action. `scripts/opportunity_status.py` infers the stage from the product folder, counts evidence labels per artifact and flags inconsistencies (refuted hypotheses still relied on, MVBP before validation, positioning without alternatives, later artifacts before earlier evidence).
