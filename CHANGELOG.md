@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.4.0 (2026-12-19)
+
+New skill `customer-profile` (Aulet Steps 3, 5, 9, 12): end-user profile, a persona based on one real interviewed person with purchasing criteria in priority order, a consistency check, the decision-making unit (champion, economic buyer, influencers, veto power, purchasing), a next-10-customers tracker, and a one-line ICP reused by later skills.
+
 ## product-creation 0.3.0 (2026-12-19)
 
 New skill `competitive-alternatives` (Dunford Step 4, Aulet Step 11): alternatives as customers see them (do nothing, manual work, people, stretched tools, direct and adjacent competitors), dated and sourced research, a two-axis position chart on the persona's top priorities, and implications; explains how the two authors' tools differ.
