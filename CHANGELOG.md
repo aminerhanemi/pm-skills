@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.14.0 (2026-12-19)
+
+New skill `experiment-design` (Bland and Osterwalder, *Testing Business Ideas*; Aulet Step 21): one hypothesis per experiment, the Test Card (hypothesis, test, metric, criteria) extended with audience and "we're wrong if" lines, discovery vs validation experiments, evidence strength, a selection guide, a library of experiments with our own rough cost/time/evidence ratings (labelled as approximations), sequences from cheap to strong, and ethics of fake doors and pre-sales; template and fictional example.
+
 ## product-creation 0.13.0 (2026-12-19)
 
 New skill `assumption-mapping` (Bland and Osterwalder, *Testing Business Ideas*; Aulet Step 20): collecting beliefs from every artifact, desirability/feasibility/viability types tied to canvas areas, "We believe that..." hypotheses that are testable, precise and discrete, team scoring of importance and evidence, the Assumptions Map, and the ordered list handed to experiment design; explains how it differs from `assumption-testing` in the other plugin. `scripts/assumption_map.py` checks wording, discreteness, precision, scores, statuses and type coverage, and prints the quadrants and the next hypotheses to test.
