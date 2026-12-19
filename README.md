@@ -42,6 +42,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`business-model`](plugins/product-creation/skills/business-model/SKILL.md) | Chooses a business model that fits how customers get value, sets a value-based pricing framework, estimates LTV and CoCA (script), compares them, and lays out a Business Model Canvas whose risky blocks become hypotheses; read-only review mode. |
 | [`assumption-mapping`](plugins/product-creation/skills/assumption-mapping/SKILL.md) | Turns the canvases and plans into testable, precise, discrete desirability, feasibility and viability hypotheses, maps them by importance and evidence, and picks the few to test first (script checks wording and draws the map). |
 | [`experiment-design`](plugins/product-creation/skills/experiment-design/SKILL.md) | Designs fair experiments for the riskiest hypotheses: a Test Card with audience, behavior metric, success and invalidation criteria set first, the cheapest suitable discovery or validation experiment from a library, and a sequence that builds evidence strength. |
+| [`experiment-evaluation`](plugins/product-creation/skills/experiment-evaluation/SKILL.md) | Evaluates experiments against the criteria set beforehand, rates evidence strength, writes Learning Cards, proposes assumption-map updates and decides persevere, pivot or kill; keeps a validation report (script checks the cards). |
 
 ## How the product-management skills work together
 

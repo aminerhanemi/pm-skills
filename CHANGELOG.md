@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.15.0 (2026-12-19)
+
+New skill `experiment-evaluation` (Bland and Osterwalder, *Testing Business Ideas*, Learn and Decide): checking that experiments ran as designed, verdicts against the pre-set criteria (supported, refuted, unclear), evidence strength on the book's four dimensions, the Learning Card, combining evidence per hypothesis, persevere/pivot/kill decisions, a validation report, and a read-only audit of past experiments. `scripts/experiments.py` checks Test and Learning Cards (missing criteria, audience or invalidation, verdict on weak evidence, criteria possibly written after the run) and summarises status.
+
 ## product-creation 0.14.0 (2026-12-19)
 
 New skill `experiment-design` (Bland and Osterwalder, *Testing Business Ideas*; Aulet Step 21): one hypothesis per experiment, the Test Card (hypothesis, test, metric, criteria) extended with audience and "we're wrong if" lines, discovery vs validation experiments, evidence strength, a selection guide, a library of experiments with our own rough cost/time/evidence ratings (labelled as approximations), sequences from cheap to strong, and ethics of fake doors and pre-sales; template and fictional example.
