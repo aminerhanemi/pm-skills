@@ -36,6 +36,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`conversation-review`](plugins/product-creation/skills/conversation-review/SKILL.md) | Reviews conversation notes with the team: facts and commitments vs compliments, fluff and ideas, commitment scoring, signs of going through the motions, proposed updates to assumptions and profile, next big 3. Read-only on the notes; script included. |
 | [`strategy-kernel`](plugins/product-creation/skills/strategy-kernel/SKILL.md) | Writes or reviews a strategy with Rumelt's kernel (diagnosis of the crux, guiding policy with what it rules out, coherent actions, proximate objectives) and checks for the hallmarks of bad strategy; review mode is read-only. |
 | [`advantage-analysis`](plugins/product-creation/skills/advantage-analysis/SKILL.md) | Defines the startup's Core (Aulet) and inventories Rumelt's sources of power and isolating mechanisms, tests whether the advantage is real and sustainable, and plans how to deepen it; names the gaps honestly. |
+| [`value-proposition`](plugins/product-creation/skills/value-proposition/SKILL.md) | Maps the persona's full life cycle with the product, sketches a high-level spec, quantifies as-is vs possible on the top priority, and checks coverage and fit with the Value Proposition Canvas; unproven claims go to assumptions. |
 
 ## How the product-management skills work together
 
