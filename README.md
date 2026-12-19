@@ -20,12 +20,7 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 | [`outcome-roadmap`](plugins/product-management/skills/outcome-roadmap/SKILL.md) | Builds and maintains a roadmap of problems and outcomes (now / next / later) with stages and confidence, dates only for high-integrity commitments, separate views for the team, leadership and sales, and a step-by-step move away from feature-and-date roadmaps. Reviews existing roadmaps read-only. Writes `product/roadmap.md`. | since v0.8.0 |
 | [`impact-review`](plugins/product-management/skills/impact-review/SKILL.md) | Plans and runs the measurement of what a release or experiment changed: instrumentation, success criteria, guardrails and a decision rule set before launch, the right comparison (A/B, holdout, staged rollout, cohorts), honest reading of results, and the decision to roll out, iterate, roll back or stop, fed back to outcomes, the tree and the roadmap. Reviews launch reports read-only. Writes `product/impact/`. | since v0.9.0 |
 | [`discovery-updates`](plugins/product-management/skills/discovery-updates/SKILL.md) | Brings stakeholders along by showing the reasoning (outcome, opportunities, why this target, options, tests) rather than conclusions: stakeholder maps, one-to-one previews with prototypes, turning opinion fights into tests, and weekly, leadership and company-wide updates and demos. Reviews updates and decks read-only. Writes `product/updates/` and `product/stakeholders.md`. | since v0.10.0 |
-
-Planned, in the order they will be added:
-
-| Skill | Will do |
-|---|---|
-| `product-review` | Read-only review of existing product docs and of a team's product practice |
+| [`product-review`](plugins/product-management/skills/product-review/SKILL.md) | Read-only review of existing product documents (strategy, goals, roadmaps, PRDs, stories, backlogs, research, readouts, updates) and of a team's product practice: evidence for every finding, severity, checklists by document type and across documents, practice-health questions and signs of a feature factory, and a small first step mapped to the other skills. Writes only its own report. | since v0.11.0 |
 
 ## How the skills work together
 
@@ -40,14 +35,18 @@ discovery-updates and product-review work across all of them
 
 ```
 product/
-  strategy.md             ← product-strategy          (available)
-  outcomes.md             ← product-outcomes          (available)
-  interviews/             ← customer-interviews       (available)
-  opportunity-tree.md     ← opportunity-solution-tree (available)
-  assumptions.csv, tests/ ← assumption-testing        (available)
-  briefs/                 ← product-brief             (available)
-  roadmap.md              ← outcome-roadmap           (available)
-  impact/                 ← impact-review             (available)
+  strategy.md             ← product-strategy
+  outcomes.md             ← product-outcomes
+  interviews/             ← customer-interviews
+  experience-map.md       ← opportunity-solution-tree
+  opportunity-tree.md     ← opportunity-solution-tree
+  assumptions.csv, tests/ ← assumption-testing
+  briefs/                 ← product-brief
+  prioritization.md       ← backlog-prioritization
+  roadmap.md              ← outcome-roadmap
+  impact/                 ← impact-review
+  updates/, stakeholders.md ← discovery-updates
+  reviews/                ← product-review (its own reports only)
 ```
 
 The folder can live in a code repository, a docs repository or a synced drive. If your team keeps docs somewhere else, tell Claude once and it will use that folder. If your goals or backlog live in a tool, paste or export them and the skills work from that.
@@ -67,6 +66,7 @@ Skills that include a small Python script (standard library only, Python 3.8+) l
 | `outcome-roadmap/scripts/roadmap.py` | `check`: outcomes, stages, confidence, dates only on commitments, commitments made while still exploring, too much in Now. `view --audience team|leadership|sales`: produces each audience's version |
 | `impact-review/scripts/ab_test.py` | `size`: people per group for a given baseline and minimum change. `compare`: rates, difference with interval, p-value, sample-ratio check. `csv`: primary and guardrail metrics together, with allowed worsening and planned-sample checks |
 | `discovery-updates/scripts/update_draft.py` | Drafts a weekly, leadership or company update from what changed in the shared product folder since a date: outcome and latest check-in, target and solutions, interviews, tests, impact decisions, roadmap and brief decisions, commitments |
+| `product-review/scripts/doc_scan.py` | Scans a folder of Markdown or text documents for warning signs (features with dates, deliverables as goals, goals without numbers, vanity metrics, solution-heavy specs, no customers, evidence or success measure) with line numbers; read-only |
 
 ## Install
 
@@ -143,6 +143,15 @@ Example prompts:
 - *"Prepare my goal-setting conversation with our VP: what we know, a realistic target range, and what a bigger target would need."*
 - *"Review these OKRs (pasted below). Don't change anything, just tell me what's wrong and how you'd rewrite each one."*
 - *"It's week 6: add this week's numbers to the check-ins and tell me if we're still on track."*
+- *"Here are the notes from yesterday's customer call. Write the interview snapshot and tell me what patterns we're seeing across all snapshots."*
+- *"Build our opportunity solution tree from the snapshots in `product/interviews/` and help us pick a target opportunity."*
+- *"We have three ideas for this opportunity. List the assumptions behind each and design the smallest tests for the riskiest ones."*
+- *"Write a brief for the reminders solution, with a first slice and user stories, and export the stories to CSV."*
+- *"Here's our backlog export. Rank it by cost of delay and tell me what doesn't trace to our outcome."*
+- *"Turn our roadmap into a now/next/later outcome roadmap and give me the version I can share with sales."*
+- *"We launch next week. Plan the impact review: what to measure, how big the sample must be, and the decision rule."*
+- *"Draft this month's leadership update from the product folder."*
+- *"Review our PRDs and roadmap in `docs/` and tell me the three biggest problems. Don't change anything."*
 
 ## Changelog
 

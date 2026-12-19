@@ -1,5 +1,17 @@
 # Changelog
 
+## product-management 0.11.0 (2026-12-18)
+
+New skill `product-review` (from *Escaping the Build Trap* ch. 1–9 and the appendix, *INSPIRED* ch. 6 and 64–67, *Continuous Discovery Habits* ch. 14), completing the planned set:
+
+- Strictly read-only review of product documents and of a team's practice, with evidence for every finding, severity levels and a separate report.
+- Checklists by document type (strategy, goals and OKRs, roadmaps, PRDs and briefs, user stories, backlogs, research notes, experiment readouts, stakeholder updates) and across documents (strategy → goals → roadmap → backlog → briefs → results).
+- Practice health: questions to ask people in different roles, signs of a feature factory, unhelpful product manager patterns, why innovation fades and teams slow down, and how to turn findings into a small first step mapped to the other skills.
+- `templates/review-report.md`.
+- `scripts/doc_scan.py`: scans a folder of Markdown or text documents for heuristic warning signs (feature-plus-date items, deliverables as goals, goals without numbers, vanity metrics, solution-heavy specs, no customers, no evidence, no success measure), with line numbers; never modifies files.
+
+Also: the README now lists all eleven skills; plugin description updated.
+
 ## product-management 0.10.0 (2026-12-18)
 
 New skill `discovery-updates` (from *Continuous Discovery Habits* ch. 13, *INSPIRED* ch. 31, 56, 61 and 62, *Escaping the Build Trap* ch. 20):
