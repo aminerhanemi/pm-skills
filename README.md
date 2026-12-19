@@ -15,12 +15,12 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 | [`customer-interviews`](plugins/product-management/skills/customer-interviews/SKILL.md) | Plans, recruits for, runs and synthesizes weekly story-based interviews that reveal needs, pain points and desires from real past behavior: research vs interview questions, excavating the story, automated recruiting, team interviewing, one snapshot per interview, problem sizing, and a B2B reference-customer program. Reviews guides and notes read-only. Writes `product/interviews/`. | since v0.3.0 |
 | [`opportunity-solution-tree`](plugins/product-management/skills/opportunity-solution-tree/SKILL.md) | Builds and maintains an opportunity solution tree from the outcome down: experience maps drafted individually then merged, opportunities from interview snapshots with one parent each, choosing one leaf target by comparing siblings (size, market, company, customer), and ideation that keeps three solutions to compare. Reviews existing trees read-only. Writes `product/opportunity-tree.md` and `product/experience-map.md`. | since v0.4.0 |
 | [`assumption-testing`](plugins/product-management/skills/assumption-testing/SKILL.md) | Finds and tests the riskiest assumptions behind a set of solution ideas: value, usability, feasibility, viability and ethical risks; story maps and pre-mortems; ranking by importance and evidence; small tests that simulate a moment and observe behavior with success criteria set first; a catalog of techniques from prototypes and fake doors to Wizard of Oz, concierge and A/B tests. Reviews experiment plans read-only. Writes `product/assumptions.csv` and `product/tests/`. | since v0.5.0 |
+| [`product-brief`](plugins/product-management/skills/product-brief/SKILL.md) | Writes a lean brief instead of a heavy PRD: opportunity assessment (objective, key result, customer problem, target customer), evidence and open risks, a customer letter for large efforts, a story map cut into release slices, and user stories with Given/When/Then acceptance criteria, measurement and rollout. Reviews existing PRDs and stories read-only. Writes `product/briefs/`. | since v0.6.0 |
 
 Planned, in the order they will be added:
 
 | Skill | Will do |
 |---|---|
-| `product-brief` | Lean brief: opportunity assessment, customer letter, story map and user stories |
 | `backlog-prioritization` | Ranking by outcome and cost of delay; separating discovery work from delivery work |
 | `outcome-roadmap` | Roadmaps by outcome and theme with confidence levels, and commitments where needed |
 | `impact-review` | Measuring what a release changed and deciding what to do next |
@@ -45,7 +45,7 @@ product/
   interviews/             ← customer-interviews       (available)
   opportunity-tree.md     ← opportunity-solution-tree (available)
   assumptions.csv, tests/ ← assumption-testing        (available)
-  briefs/                 ← product-brief
+  briefs/                 ← product-brief             (available)
   roadmap.md              ← outcome-roadmap
   impact/                 ← impact-review
 ```
@@ -62,6 +62,7 @@ Skills that include a small Python script (standard library only, Python 3.8+) l
 | `customer-interviews/scripts/snapshots.py` | Tallies tagged opportunities across interview snapshots by segment and date, flags untagged opportunities and solutions written as needs, and lists weeks without interviews. `--since`, `--segment`, `--json` |
 | `opportunity-solution-tree/scripts/ost.py` | Checks an opportunity tree written as an indented list (one outcome root, solutions under opportunities, tests under solutions, one leaf target, about three solutions, no duplicates, vertical chains, disguised solutions or feelings) and draws it as a Mermaid flowchart |
 | `assumption-testing/scripts/assumptions.py` | `map`: ranks assumptions per idea by importance and evidence, highlights shared ones, quadrant view, phrasing and coverage checks. `tests`: checks test plans for success criteria with numbers, participants, verdicts and decisions |
+| `product-brief/scripts/brief_stories.py` | Checks a brief's four assessment answers and its stories (who, benefit, acceptance criteria, vague words, size, a first slice) and exports the stories to a tool-neutral CSV with `--csv` |
 
 ## Install
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## product-management 0.6.0 (2026-12-18)
+
+New skill `product-brief` (from *INSPIRED* ch. 6, 35, 36 and 38, *Escaping the Build Trap* ch. 19):
+
+- A lean brief instead of a heavy PRD: opportunity assessment (objective, key result, customer problem, target customer), evidence and open risks, a short solution overview pointing to the prototype.
+- Customer letter (or press-release variant) for larger efforts.
+- Story maps with release slices: the smallest end-to-end first slice, ways to make stories smaller, re-slicing after each release.
+- User stories with concrete Given/When/Then acceptance criteria, cross-cutting quality needs, measurement stories that ship with slice 1.
+- Out of scope, launch and rollout, a decisions log, and "done" meaning the outcome was checked.
+- Using the brief where a PRD is mandatory; read-only review of existing PRDs, specs and stories.
+- `templates/brief.md`.
+- `scripts/brief_stories.py`: checks the four assessment answers and each story (who, benefit, criteria, vague words, size, slice 1) and exports stories to a tool-neutral CSV.
+
 ## product-management 0.5.0 (2026-12-18)
 
 New skill `assumption-testing` (from *Continuous Discovery Habits* ch. 9–10, *INSPIRED* ch. 33–34 and 42–56, *Escaping the Build Trap* ch. 18):
