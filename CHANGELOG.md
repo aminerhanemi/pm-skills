@@ -1,5 +1,17 @@
 # Changelog
 
+## product-management 0.4.0 (2026-12-18)
+
+New skill `opportunity-solution-tree` (from *Continuous Discovery Habits* ch. 2, 4, 6–8 and 12):
+
+- Experience maps: scoping from the outcome, drafting individually, merging into the moments that become the tree's top-level branches.
+- Mapping opportunities from interview snapshots: three filters, one parent per opportunity, structuring branches, and the anti-patterns (company perspective, vertical chains, two parents, vague themes, solutions in disguise, feelings).
+- Choosing one leaf target opportunity by comparing siblings level by level through size, market, company and customer lenses, without a scoring formula, as a reversible decision.
+- Ideation: individually over several sessions, 15–20 ideas, narrowing to three by group voting, keeping three solutions to compare.
+- A plain-text tree format (`Outcome:`, `O:`, `S:`, `T:` with tags, interview counts and a `{target}` marker), kept current weekly; read-only review.
+- Templates: opportunity tree, experience map.
+- `scripts/ost.py`: checks the tree's structural rules and common anti-patterns, and draws it as a Mermaid flowchart (`--mermaid`, `--json`).
+
 ## product-management 0.3.0 (2026-12-18)
 
 New skill `customer-interviews` (from *Continuous Discovery Habits* ch. 5, *INSPIRED* ch. 39 and 41, *Escaping the Build Trap* ch. 17):
