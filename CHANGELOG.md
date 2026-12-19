@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.8.0 (2026-12-19)
+
+New skill `advantage-analysis` (Rumelt's sources of power and isolating mechanisms; Aulet Step 10, the Core): candidate Cores and one chosen Core, an evidence-labelled inventory of leverage, chain-link limits, design, focus, dynamics and incumbent inertia, a sustainability test, Rumelt's four routes to grow an advantage, and explicit gaps; explains how Aulet's and Rumelt's views differ.
+
 ## product-creation 0.7.0 (2026-12-19)
 
 New skill `strategy-kernel` (Rumelt, *Good Strategy/Bad Strategy*): diagnosis of the crux, a guiding policy that states what it rules out, coherent actions, proximate objectives, the strategy written as a testable hypothesis, the four hallmarks of bad strategy as a self-check, and a read-only review procedure for existing strategy documents; template and fictional example.
