@@ -19,12 +19,12 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 | [`backlog-prioritization`](plugins/product-management/skills/backlog-prioritization/SKILL.md) | Orders a backlog by outcome and cost of delay instead of opinion: traces items to outcomes, separates discovery, delivery, health, commitments and requests, ranks delivery work by cost of delay ÷ duration (CD3), protects capacity shares, turns stakeholder requests into problems and explains "not now". Reviews existing backlogs read-only. Writes `product/prioritization.md`. | since v0.7.0 |
 | [`outcome-roadmap`](plugins/product-management/skills/outcome-roadmap/SKILL.md) | Builds and maintains a roadmap of problems and outcomes (now / next / later) with stages and confidence, dates only for high-integrity commitments, separate views for the team, leadership and sales, and a step-by-step move away from feature-and-date roadmaps. Reviews existing roadmaps read-only. Writes `product/roadmap.md`. | since v0.8.0 |
 | [`impact-review`](plugins/product-management/skills/impact-review/SKILL.md) | Plans and runs the measurement of what a release or experiment changed: instrumentation, success criteria, guardrails and a decision rule set before launch, the right comparison (A/B, holdout, staged rollout, cohorts), honest reading of results, and the decision to roll out, iterate, roll back or stop, fed back to outcomes, the tree and the roadmap. Reviews launch reports read-only. Writes `product/impact/`. | since v0.9.0 |
+| [`discovery-updates`](plugins/product-management/skills/discovery-updates/SKILL.md) | Brings stakeholders along by showing the reasoning (outcome, opportunities, why this target, options, tests) rather than conclusions: stakeholder maps, one-to-one previews with prototypes, turning opinion fights into tests, and weekly, leadership and company-wide updates and demos. Reviews updates and decks read-only. Writes `product/updates/` and `product/stakeholders.md`. | since v0.10.0 |
 
 Planned, in the order they will be added:
 
 | Skill | Will do |
 |---|---|
-| `discovery-updates` | Showing stakeholders the evidence and decisions behind the work |
 | `product-review` | Read-only review of existing product docs and of a team's product practice |
 
 ## How the skills work together
@@ -66,6 +66,7 @@ Skills that include a small Python script (standard library only, Python 3.8+) l
 | `backlog-prioritization/scripts/cost_of_delay.py` | Ranks a backlog CSV (from any tracker) by CD3 in money or value × urgency, computes start-by dates for fixed-date items, checks capacity shares and the cut-off, and flags unlinked items, unconverted requests, oversized items and mixed scales |
 | `outcome-roadmap/scripts/roadmap.py` | `check`: outcomes, stages, confidence, dates only on commitments, commitments made while still exploring, too much in Now. `view --audience team|leadership|sales`: produces each audience's version |
 | `impact-review/scripts/ab_test.py` | `size`: people per group for a given baseline and minimum change. `compare`: rates, difference with interval, p-value, sample-ratio check. `csv`: primary and guardrail metrics together, with allowed worsening and planned-sample checks |
+| `discovery-updates/scripts/update_draft.py` | Drafts a weekly, leadership or company update from what changed in the shared product folder since a date: outcome and latest check-in, target and solutions, interviews, tests, impact decisions, roadmap and brief decisions, commitments |
 
 ## Install
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## product-management 0.10.0 (2026-12-18)
+
+New skill `discovery-updates` (from *Continuous Discovery Habits* ch. 13, *INSPIRED* ch. 31, 56, 61 and 62, *Escaping the Build Trap* ch. 20):
+
+- Showing the work instead of the conclusion: walking stakeholders through outcome, opportunity space, choice, target, solutions, assumptions and decision, asking for input at each step.
+- Stakeholder mapping; previewing solutions one to one with realistic prototypes rather than group sign-offs with slides; turning opinion conflicts into small tests; handling stakeholders who want a specific solution and functions that resist a new direction.
+- Update formats by audience: weekly, leadership, company-wide learning share, demos, closing the loop with requesters; writing tips and a read-only review checklist.
+- Templates: stakeholder map, update, walkthrough agenda.
+- `scripts/update_draft.py`: drafts a weekly, leadership or company update from recent changes in the shared product folder (outcome and latest check-in, target and solutions, interviews, tests, impact decisions, roadmap and brief decisions, commitments).
+
 ## product-management 0.9.0 (2026-12-18)
 
 New skill `impact-review` (from *Continuous Discovery Habits* ch. 11, *Escaping the Build Trap* ch. 19, *INSPIRED* ch. 54):
