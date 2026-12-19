@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.7.0 (2026-12-19)
+
+New skill `strategy-kernel` (Rumelt, *Good Strategy/Bad Strategy*): diagnosis of the crux, a guiding policy that states what it rules out, coherent actions, proximate objectives, the strategy written as a testable hypothesis, the four hallmarks of bad strategy as a self-check, and a read-only review procedure for existing strategy documents; template and fictional example.
+
 ## product-creation 0.6.0 (2026-12-19)
 
 New skill `conversation-review` (Fitzpatrick, *The Mom Test*): team review of notes, classifying statements (fact, commitment, compliment, fluff, idea, emotion), scoring commitment and advancement, the signs of going through the motions, updating beliefs only from facts and commitments, and choosing the next big 3; read-only on the original notes. `scripts/conversation_log.py` summarises tagged notes (Fitzpatrick's symbols also accepted), lists pains, workarounds and money mentions, and flags meetings without facts, commitment or next step, compliment-heavy notes and hypothetical statements tagged as facts.

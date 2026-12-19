@@ -34,6 +34,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`customer-profile`](plugins/product-creation/skills/customer-profile/SKILL.md) | Builds the end-user profile, one persona based on a real person with ranked buying criteria, the decision-making unit and a tracked list of the next 10 real customers; ends with a one-line ICP. |
 | [`customer-conversations`](plugins/product-creation/skills/customer-conversations/SKILL.md) | Plans and runs Mom Test conversations: who-where slices, the big 3 questions, questions about the customer's life and past, casual framing, steering away from compliments and fluff, and asking for commitment. Notes go to `product/conversations/`. |
 | [`conversation-review`](plugins/product-creation/skills/conversation-review/SKILL.md) | Reviews conversation notes with the team: facts and commitments vs compliments, fluff and ideas, commitment scoring, signs of going through the motions, proposed updates to assumptions and profile, next big 3. Read-only on the notes; script included. |
+| [`strategy-kernel`](plugins/product-creation/skills/strategy-kernel/SKILL.md) | Writes or reviews a strategy with Rumelt's kernel (diagnosis of the crux, guiding policy with what it rules out, coherent actions, proximate objectives) and checks for the hallmarks of bad strategy; review mode is read-only. |
 
 ## How the product-management skills work together
 
