@@ -29,6 +29,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | Skill | What it does |
 |---|---|
 | [`market-segmentation`](plugins/product-creation/skills/market-segmentation/SKILL.md) | Lists concrete segments, researches them with real conversations, scores them on Aulet's eight beachhead questions and recommends one beachhead market. Writes `product/market-research.md`. |
+| [`market-sizing`](plugins/product-creation/skills/market-sizing/SKILL.md) | Sizes the beachhead TAM bottom-up (end users × annual revenue each), cross-checks top-down and with comparables, sizes follow-on markets and optionally SAM/SOM, with every number labelled and sourced. Script included. |
 
 ## How the product-management skills work together
 

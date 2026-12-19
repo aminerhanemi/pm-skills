@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.2.0 (2026-12-19)
+
+New skill `market-sizing` (Aulet Steps 4 and 14): bottom-up beachhead TAM from counted end users × annual revenue per end user, top-down and comparable cross-checks, follow-on markets, optional SAM/SOM kept separate as a non-Aulet adaptation, strict evidence labels. `scripts/market_size.py` computes TAM/SAM/SOM ranges, compares top-down and bottom-up, and flags unlabelled, unsourced or very wide inputs.
+
 ## product-creation 0.1.0 (2026-12-19)
 
 New plugin `product-creation` (zero-to-one product creation, five new source books) with its first skill, `market-segmentation` (Aulet, *Disciplined Entrepreneurship* Steps 0, 1, 1A, 2): segment brainstorm and definition test, segmentation matrix, primary market research, scoring on the eight beachhead questions, one beachhead with runners-up and open questions; template and fictional example. Marketplace lists the new plugin; plugin README with the skill catalog, shared files and evidence labels. (Also rewords one sentence in `product-management`'s `product-strategy`.)
