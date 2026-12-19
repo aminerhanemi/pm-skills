@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.5.0 (2026-12-19)
+
+New skill `customer-conversations` (Fitzpatrick, *The Mom Test*): the three rules, the big 3 questions, look before you zoom, casual conversations, steering away from compliments, fluff, feature requests and emotions toward facts, commitment and advancement (time, reputation, money), customer slicing into who-where pairs, finding conversations and the Vision / Framing / Weakness / Pedestal / Ask framing; a table of bad questions rewritten, plan and notes templates with signal tags, and a fictional example. Explains how it differs from `customer-interviews` in the other plugin.
+
 ## product-creation 0.4.0 (2026-12-19)
 
 New skill `customer-profile` (Aulet Steps 3, 5, 9, 12): end-user profile, a persona based on one real interviewed person with purchasing criteria in priority order, a consistency check, the decision-making unit (champion, economic buyer, influencers, veto power, purchasing), a next-10-customers tracker, and a one-line ICP reused by later skills.

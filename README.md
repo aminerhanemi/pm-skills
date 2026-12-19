@@ -32,6 +32,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`market-sizing`](plugins/product-creation/skills/market-sizing/SKILL.md) | Sizes the beachhead TAM bottom-up (end users × annual revenue each), cross-checks top-down and with comparables, sizes follow-on markets and optionally SAM/SOM, with every number labelled and sourced. Script included. |
 | [`competitive-alternatives`](plugins/product-creation/skills/competitive-alternatives/SKILL.md) | Lists what customers would really do instead (status quo included), researches each alternative with dated sources, and charts your position on the persona's top two priorities. |
 | [`customer-profile`](plugins/product-creation/skills/customer-profile/SKILL.md) | Builds the end-user profile, one persona based on a real person with ranked buying criteria, the decision-making unit and a tracked list of the next 10 real customers; ends with a one-line ICP. |
+| [`customer-conversations`](plugins/product-creation/skills/customer-conversations/SKILL.md) | Plans and runs Mom Test conversations: who-where slices, the big 3 questions, questions about the customer's life and past, casual framing, steering away from compliments and fluff, and asking for commitment. Notes go to `product/conversations/`. |
 
 ## How the product-management skills work together
 
