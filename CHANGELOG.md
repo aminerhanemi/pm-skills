@@ -1,5 +1,18 @@
 # Changelog
 
+## product-management 0.8.0 (2026-12-18)
+
+New skill `outcome-roadmap` (from *INSPIRED* ch. 22–23, 30 and 60, *Escaping the Build Trap* ch. 20):
+
+- Why feature-and-date roadmaps fail, and what any alternative must still answer (most valuable work first, dependable dates where truly needed).
+- Now / next / later by problem and outcome, with strategy link, hypothesis, stage (exploring, early access, limited rollout, available to all) and confidence with a reason.
+- High-integrity commitments: separate the request from the commitment, time-boxed discovery first, the team commits, tracked, few.
+- Audience views for the team, leadership and sales or customers, and an agreement with sales on which stages they can sell.
+- Moving step by step away from a feature roadmap, with answers to common objections; a quarterly and monthly review rhythm.
+- Read-only roadmap review.
+- `templates/roadmap.md`.
+- `scripts/roadmap.py`: `check` (outcomes, stages, confidence reasons, dates only on commitments, commitments made while exploring, too much in Now) and `view --audience team|leadership|sales`.
+
 ## product-management 0.7.0 (2026-12-18)
 
 New skill `backlog-prioritization` (from *Escaping the Build Trap* ch. 13 and 19, *Continuous Discovery Habits* ch. 7, *INSPIRED* ch. 22–23):

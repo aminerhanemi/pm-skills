@@ -17,12 +17,12 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 | [`assumption-testing`](plugins/product-management/skills/assumption-testing/SKILL.md) | Finds and tests the riskiest assumptions behind a set of solution ideas: value, usability, feasibility, viability and ethical risks; story maps and pre-mortems; ranking by importance and evidence; small tests that simulate a moment and observe behavior with success criteria set first; a catalog of techniques from prototypes and fake doors to Wizard of Oz, concierge and A/B tests. Reviews experiment plans read-only. Writes `product/assumptions.csv` and `product/tests/`. | since v0.5.0 |
 | [`product-brief`](plugins/product-management/skills/product-brief/SKILL.md) | Writes a lean brief instead of a heavy PRD: opportunity assessment (objective, key result, customer problem, target customer), evidence and open risks, a customer letter for large efforts, a story map cut into release slices, and user stories with Given/When/Then acceptance criteria, measurement and rollout. Reviews existing PRDs and stories read-only. Writes `product/briefs/`. | since v0.6.0 |
 | [`backlog-prioritization`](plugins/product-management/skills/backlog-prioritization/SKILL.md) | Orders a backlog by outcome and cost of delay instead of opinion: traces items to outcomes, separates discovery, delivery, health, commitments and requests, ranks delivery work by cost of delay ÷ duration (CD3), protects capacity shares, turns stakeholder requests into problems and explains "not now". Reviews existing backlogs read-only. Writes `product/prioritization.md`. | since v0.7.0 |
+| [`outcome-roadmap`](plugins/product-management/skills/outcome-roadmap/SKILL.md) | Builds and maintains a roadmap of problems and outcomes (now / next / later) with stages and confidence, dates only for high-integrity commitments, separate views for the team, leadership and sales, and a step-by-step move away from feature-and-date roadmaps. Reviews existing roadmaps read-only. Writes `product/roadmap.md`. | since v0.8.0 |
 
 Planned, in the order they will be added:
 
 | Skill | Will do |
 |---|---|
-| `outcome-roadmap` | Roadmaps by outcome and theme with confidence levels, and commitments where needed |
 | `impact-review` | Measuring what a release changed and deciding what to do next |
 | `discovery-updates` | Showing stakeholders the evidence and decisions behind the work |
 | `product-review` | Read-only review of existing product docs and of a team's product practice |
@@ -46,7 +46,7 @@ product/
   opportunity-tree.md     ← opportunity-solution-tree (available)
   assumptions.csv, tests/ ← assumption-testing        (available)
   briefs/                 ← product-brief             (available)
-  roadmap.md              ← outcome-roadmap
+  roadmap.md              ← outcome-roadmap           (available)
   impact/                 ← impact-review
 ```
 
@@ -64,6 +64,7 @@ Skills that include a small Python script (standard library only, Python 3.8+) l
 | `assumption-testing/scripts/assumptions.py` | `map`: ranks assumptions per idea by importance and evidence, highlights shared ones, quadrant view, phrasing and coverage checks. `tests`: checks test plans for success criteria with numbers, participants, verdicts and decisions |
 | `product-brief/scripts/brief_stories.py` | Checks a brief's four assessment answers and its stories (who, benefit, acceptance criteria, vague words, size, a first slice) and exports the stories to a tool-neutral CSV with `--csv` |
 | `backlog-prioritization/scripts/cost_of_delay.py` | Ranks a backlog CSV (from any tracker) by CD3 in money or value × urgency, computes start-by dates for fixed-date items, checks capacity shares and the cut-off, and flags unlinked items, unconverted requests, oversized items and mixed scales |
+| `outcome-roadmap/scripts/roadmap.py` | `check`: outcomes, stages, confidence, dates only on commitments, commitments made while still exploring, too much in Now. `view --audience team|leadership|sales`: produces each audience's version |
 
 ## Install
 
