@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.13.0 (2026-12-19)
+
+New skill `assumption-mapping` (Bland and Osterwalder, *Testing Business Ideas*; Aulet Step 20): collecting beliefs from every artifact, desirability/feasibility/viability types tied to canvas areas, "We believe that..." hypotheses that are testable, precise and discrete, team scoring of importance and evidence, the Assumptions Map, and the ordered list handed to experiment design; explains how it differs from `assumption-testing` in the other plugin. `scripts/assumption_map.py` checks wording, discreteness, precision, scores, statuses and type coverage, and prints the quadrants and the next hypotheses to test.
+
 ## product-creation 0.12.0 (2026-12-19)
 
 New skill `business-model` (Aulet Steps 15–17 and 19; Business Model Canvas): business model options and fit, a value-based pricing framework with early-adopter terms, LTV as the present value of a customer's gross profit over about five years, CoCA by horizon, the LTV:CoCA comparison (with the 3:1 rule of thumb Aulet relays from David Skok), the nine-block canvas with evidence labels, and desirability/feasibility/viability hypotheses handed to assumption mapping; read-only review mode. `scripts/unit_economics.py` computes LTV, CoCA, ratio and payback for low and high cases and flags unrealistic or unlabelled inputs.

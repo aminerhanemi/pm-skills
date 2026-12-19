@@ -1,0 +1,5 @@
+id,hypothesis,type,source,importance,evidence,evidence_source,status,experiment
+H1,"We believe that ops directors of 4-20 site restaurant groups review food cost per site at least monthly",desirability,customer-profile,4,3,"11 conversations, Jan 2027",untested,
+H2,"We believe that head chefs will log waste on at least 80% of service days without being reminded",desirability,value-proposition,5,1,,untested,
+H3,"We believe that we can integrate with the two most common inventory tools in the segment within 6 weeks",feasibility,strategy-kernel,4,2,"public API docs, Dec 2026",untested,
+H4,"We believe that groups will pay at least $500 per site per year",viability,business-model,5,1,,untested,
