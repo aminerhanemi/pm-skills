@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.3.0 (2026-12-19)
+
+New skill `competitive-alternatives` (Dunford Step 4, Aulet Step 11): alternatives as customers see them (do nothing, manual work, people, stretched tools, direct and adjacent competitors), dated and sourced research, a two-axis position chart on the persona's top priorities, and implications; explains how the two authors' tools differ.
+
 ## product-creation 0.2.0 (2026-12-19)
 
 New skill `market-sizing` (Aulet Steps 4 and 14): bottom-up beachhead TAM from counted end users × annual revenue per end user, top-down and comparable cross-checks, follow-on markets, optional SAM/SOM kept separate as a non-Aulet adaptation, strict evidence labels. `scripts/market_size.py` computes TAM/SAM/SOM ranges, compares top-down and bottom-up, and flags unlabelled, unsourced or very wide inputs.

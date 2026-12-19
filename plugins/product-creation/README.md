@@ -10,6 +10,7 @@ The skills put into practice the methods of five books (see [Credits](#credits))
 |---|---|---|---|---|---|
 | [`market-segmentation`](skills/market-segmentation/SKILL.md) | Candidate segments, segmentation matrix, primary market research, beachhead choice | Start of a new venture; "everyone" is the customer; choosing or re-choosing who to sell to first | Idea or technology, team values and network | `product/market-research.md` (segments, scores, beachhead) | Aulet, Disciplined Entrepreneurship, Steps 0–2 |
 | [`market-sizing`](skills/market-sizing/SKILL.md) | Beachhead and follow-on TAM ranges, cross-checks, optional SAM/SOM | A beachhead is chosen; "how big is this market?"; a market number looks invented | Beachhead definition; sources for end-user counts and spending | Sizing section of `product/market-research.md`; `market_size.py` table | Aulet, Steps 4 and 14 (SAM/SOM: common practice, labelled as adaptation) |
+| [`competitive-alternatives`](skills/competitive-alternatives/SKILL.md) | True competitive alternatives, sourced research, competitive position chart | Listing competitors; before positioning; "we have no competition" | Target customer; what they do today (conversations) | `product/competitive-alternatives.md` | Dunford, Obviously Awesome Step 4; Aulet Step 11 |
 
 ## Shared files
 
