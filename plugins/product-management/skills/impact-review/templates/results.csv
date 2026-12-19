@@ -1,0 +1,3 @@
+metric,role,direction,a_count,a_total,b_count,b_total,planned_total,max_worsening
+Invoices paid within 14 days,primary,higher,912,2400,1010,2410,4800,
+Reminder email unsubscribes,guardrail,lower,0,2400,12,2410,,1

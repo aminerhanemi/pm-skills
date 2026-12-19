@@ -1,5 +1,17 @@
 # Changelog
 
+## product-management 0.9.0 (2026-12-18)
+
+New skill `impact-review` (from *Continuous Discovery Habits* ch. 11, *Escaping the Build Trap* ch. 19, *INSPIRED* ch. 54):
+
+- Done means the outcome was checked: plan before launch (outcome, leading indicators, guardrails, comparison method, sample size, success criteria, decision rule), read out after.
+- Instrumenting only what the decision needs; counting people vs actions; verifying tracking.
+- Ways to compare: A/B test, discovery split on a small share, holdout, staged rollout, cohorts, before/after, plus qualitative follow-up; what to do without enough traffic.
+- Reading results honestly: intervals, p-values, peeking, many metrics, segment fishing, novelty, feature usage as success, sample-ratio mismatch, leading indicator vs outcome; blameless learning.
+- Decisions (roll out, iterate, roll back, stop) fed back to outcomes, the opportunity tree and the roadmap; read-only review of launch reports.
+- Templates: impact review, results CSV.
+- `scripts/ab_test.py`: `size` (sample per group, unequal splits), `compare` (rates, interval, p-value, sample-ratio check, planned sample), `csv` (primary and guardrail metrics with allowed worsening).
+
 ## product-management 0.8.0 (2026-12-18)
 
 New skill `outcome-roadmap` (from *INSPIRED* ch. 22–23, 30 and 60, *Escaping the Build Trap* ch. 20):
