@@ -43,6 +43,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`assumption-mapping`](plugins/product-creation/skills/assumption-mapping/SKILL.md) | Turns the canvases and plans into testable, precise, discrete desirability, feasibility and viability hypotheses, maps them by importance and evidence, and picks the few to test first (script checks wording and draws the map). |
 | [`experiment-design`](plugins/product-creation/skills/experiment-design/SKILL.md) | Designs fair experiments for the riskiest hypotheses: a Test Card with audience, behavior metric, success and invalidation criteria set first, the cheapest suitable discovery or validation experiment from a library, and a sequence that builds evidence strength. |
 | [`experiment-evaluation`](plugins/product-creation/skills/experiment-evaluation/SKILL.md) | Evaluates experiments against the criteria set beforehand, rates evidence strength, writes Learning Cards, proposes assumption-map updates and decides persevere, pivot or kill; keeps a validation report (script checks the cards). |
+| [`mvbp-definition`](plugins/product-creation/skills/mvbp-definition/SKILL.md) | Scopes the minimum viable business product (customers get value, pay, and give feedback), sets adoption and payment metrics with go/no-go thresholds, plans the feedback loop and sketches the product plan beyond the beachhead. |
 
 ## How the product-management skills work together
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.16.0 (2026-12-19)
+
+New skill `mvbp-definition` (Aulet Steps 22–24): a readiness check against the validation report, an MVBP scoped by Aulet's three conditions (value, payment, feedback loop) with a scope test, MVBP vs MVP explained, delivery form and terms, adoption and payment metrics with thresholds set before launch (Aulet's "dogs eat the dog food" proof), the feedback loop, and a product plan into follow-on markets.
+
 ## product-creation 0.15.0 (2026-12-19)
 
 New skill `experiment-evaluation` (Bland and Osterwalder, *Testing Business Ideas*, Learn and Decide): checking that experiments ran as designed, verdicts against the pre-set criteria (supported, refuted, unclear), evidence strength on the book's four dimensions, the Learning Card, combining evidence per hypothesis, persevere/pivot/kill decisions, a validation report, and a read-only audit of past experiments. `scripts/experiments.py` checks Test and Learning Cards (missing criteria, audience or invalidation, verdict on weak evidence, criteria possibly written after the run) and summarises status.

@@ -1,7 +1,7 @@
 {
   "name": "product-creation",
   "description": "Skills that take a software product idea from zero to a validated first product: segmentation, market sizing, customer conversations, strategy, positioning, business model, assumptions, experiments and MVBP, coordinated by an orchestrator",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "author": {
     "name": "aminerhanemi"
   },
