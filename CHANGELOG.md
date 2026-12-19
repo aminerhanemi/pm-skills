@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.6.0 (2026-12-19)
+
+New skill `conversation-review` (Fitzpatrick, *The Mom Test*): team review of notes, classifying statements (fact, commitment, compliment, fluff, idea, emotion), scoring commitment and advancement, the signs of going through the motions, updating beliefs only from facts and commitments, and choosing the next big 3; read-only on the original notes. `scripts/conversation_log.py` summarises tagged notes (Fitzpatrick's symbols also accepted), lists pains, workarounds and money mentions, and flags meetings without facts, commitment or next step, compliment-heavy notes and hypothetical statements tagged as facts.
+
 ## product-creation 0.5.0 (2026-12-19)
 
 New skill `customer-conversations` (Fitzpatrick, *The Mom Test*): the three rules, the big 3 questions, look before you zoom, casual conversations, steering away from compliments, fluff, feature requests and emotions toward facts, commitment and advancement (time, reputation, money), customer slicing into who-where pairs, finding conversations and the Vision / Framing / Weakness / Pedestal / Ask framing; a table of bad questions rewritten, plan and notes templates with signal tags, and a fictional example. Explains how it differs from `customer-interviews` in the other plugin.
