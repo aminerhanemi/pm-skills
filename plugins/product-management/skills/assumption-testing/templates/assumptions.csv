@@ -1,0 +1,6 @@
+id,idea,assumption,type,importance,evidence,status,test
+A1,reminders,Owners want the product to chase late payers on their behalf,value,5,2,untested,
+A2,reminders;portal,Clients pay sooner after a reminder than with no reminder,value,5,3,untested,
+A3,reminders,We know within a day whether an invoice is paid,feasibility,4,2,untested,
+A4,portal,Clients will open a portal link from an invoice email,value,4,1,untested,
+A5,reminders,Clients receiving reminders find them fair and reasonable,ethical,3,1,untested,

@@ -1,5 +1,19 @@
 # Changelog
 
+## product-management 0.5.0 (2026-12-18)
+
+New skill `assumption-testing` (from *Continuous Discovery Habits* ch. 9–10, *INSPIRED* ch. 33–34 and 42–56, *Escaping the Build Trap* ch. 18):
+
+- Testing assumptions instead of whole ideas, across a set of ideas, to avoid falling for the first one.
+- Five kinds of risk: value, usability, feasibility, viability, ethical, with prompts for each.
+- Surfacing assumptions: story-mapping each idea, walking each step, pre-mortems, walking up the tree; phrasing as must-be-true.
+- Choosing what to test by importance and evidence; leap-of-faith and shared assumptions first.
+- Test design: simulate a moment and observe behavior, success criteria before results, small first then larger; value tests that ask people to pay with money, reputation, time or effort; usability tests; feasibility spikes; viability reviews with each business function; ethics of testing.
+- Catalog of techniques (prototypes of several fidelities, Wizard of Oz, concierge, fake doors, landing pages, letters of intent, beta, A/B, hack days) matched to the assumption being tested.
+- When not to test much, regulated products, internal tools, B2B with few customers; read-only review of experiment plans.
+- Templates: assumptions CSV, test plan, story map.
+- `scripts/assumptions.py`: `map` ranks assumptions per idea, highlights shared ones, draws the quadrants and checks phrasing and coverage; `tests` checks plans for criteria, numbers, verdicts and decisions.
+
 ## product-management 0.4.0 (2026-12-18)
 
 New skill `opportunity-solution-tree` (from *Continuous Discovery Habits* ch. 2, 4, 6–8 and 12):
