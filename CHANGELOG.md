@@ -1,5 +1,18 @@
 # Changelog
 
+## product-management 0.2.0 (2026-12-18)
+
+New skill `product-strategy` (from *Escaping the Build Trap* ch. 10–14, *INSPIRED* ch. 24–27 and 37):
+
+- Strategy as a decision framework: company vision, strategic intents, product vision, product strategy (one target market at a time), product principles, product initiatives, portfolio balance.
+- Diagnosing the knowledge, alignment and effects gaps before writing anything.
+- Choosing the next target market by size, go-to-market fit, time to market, fit with intents and evidence.
+- Product principles written as trade-off rules, tested against past decisions.
+- Product initiatives as problem statements with a business result, handed to `product-outcomes`.
+- Canvas for brand-new products, with the value risk tackled first.
+- Applying the strategy to a request (fits / park / doesn't fit) and a read-only review checklist.
+- `templates/strategy.md`, the shared `product/strategy.md` file with a change log.
+
 ## product-management 0.1.0 (2026-12-18)
 
 New plugin and first skill, `product-outcomes` (from *Escaping the Build Trap* ch. 15–16, *INSPIRED* ch. 28–30 and *Continuous Discovery Habits* ch. 3):
