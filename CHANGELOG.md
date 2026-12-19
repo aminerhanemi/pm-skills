@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.11.0 (2026-12-19)
+
+New skill `customer-acquisition` (Aulet Steps 13, 13A, 18): the process to acquire a paying customer with DMU roles, durations, obstacles and effort per step, the sales cycle range handed to CoCA, windows of opportunity and triggers (including habits), and a short/medium/long-term revenue engine tied to lifetime value.
+
 ## product-creation 0.10.0 (2026-12-19)
 
 New skill `positioning` (Dunford, *Obviously Awesome*): positioning as context, the five components plus trends, her ten-step process in sequence, the three market frame styles (head to head, big fish in a small pond, create a new game), a positioning canvas and statement, claims needing proof handed to experiments, and a pre-launch adaptation that marks positioning as a hypothesis; fictional example.
