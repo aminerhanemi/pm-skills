@@ -1,6 +1,6 @@
 # pm-skills
 
-Reusable [Claude](https://claude.ai) skills for product management teams. They help Claude set outcomes, run discovery, write lean briefs, prioritize, plan roadmaps and review existing product docs, for any product, any company size and any tool. Every shared file is plain Markdown or CSV, so nothing depends on a particular issue tracker, analytics tool or wiki.
+Reusable [Claude](https://claude.ai) skills for product teams. The `product-management` plugin helps Claude set outcomes, run discovery, write lean briefs, prioritize, plan roadmaps and review existing product docs; the `product-creation` plugin takes a new product idea from zero to a validated first product. Both work for any product, any company size and any tool. Every shared file is plain Markdown or CSV, so nothing depends on a particular issue tracker, analytics tool or wiki.
 
 The repository is a Claude Code **plugin marketplace**. Each plugin under `plugins/` is a group of related skills.
 
@@ -22,7 +22,15 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 | [`discovery-updates`](plugins/product-management/skills/discovery-updates/SKILL.md) | Brings stakeholders along by showing the reasoning (outcome, opportunities, why this target, options, tests) rather than conclusions: stakeholder maps, one-to-one previews with prototypes, turning opinion fights into tests, and weekly, leadership and company-wide updates and demos. Reviews updates and decks read-only. Writes `product/updates/` and `product/stakeholders.md`. | since v0.10.0 |
 | [`product-review`](plugins/product-management/skills/product-review/SKILL.md) | Read-only review of existing product documents (strategy, goals, roadmaps, PRDs, stories, backlogs, research, readouts, updates) and of a team's product practice: evidence for every finding, severity, checklists by document type and across documents, practice-health questions and signs of a feature factory, and a small first step mapped to the other skills. Writes only its own report. | since v0.11.0 |
 
-## How the skills work together
+### `product-creation`
+
+From idea to validated first product, coordinated by `product-creation-orchestrator`. Full catalog with inputs, outputs and sources: [plugins/product-creation/README.md](plugins/product-creation/README.md).
+
+| Skill | What it does |
+|---|---|
+| [`market-segmentation`](plugins/product-creation/skills/market-segmentation/SKILL.md) | Lists concrete segments, researches them with real conversations, scores them on Aulet's eight beachhead questions and recommends one beachhead market. Writes `product/market-research.md`. |
+
+## How the product-management skills work together
 
 Each skill can be used alone, but they follow the loop product teams work in, and they share files in a `product/` folder, so the output of one becomes the input of the next:
 

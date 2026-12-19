@@ -1,0 +1,29 @@
+# product-creation
+
+Skills that help a founder or product team take a vague software product idea to a validated first product: who exactly the first customers are, whether their problem is real, how the product will be positioned and make money, which assumptions could sink it, and what the minimum viable business product is. An orchestrator skill works out where you are and runs only the skills you need.
+
+The skills put into practice the methods of five books (see [Credits](#credits)). Each skill names the book and framework it comes from and marks where it adds its own operational steps. Nothing here reproduces the books; read them for the full reasoning.
+
+## Skill catalog
+
+| Skill | Responsibility | Use when | Needs | Produces | Source |
+|---|---|---|---|---|---|
+| [`market-segmentation`](skills/market-segmentation/SKILL.md) | Candidate segments, segmentation matrix, primary market research, beachhead choice | Start of a new venture; "everyone" is the customer; choosing or re-choosing who to sell to first | Idea or technology, team values and network | `product/market-research.md` (segments, scores, beachhead) | Aulet, Disciplined Entrepreneurship, Steps 0–2 |
+
+## Shared files
+
+All skills read and write plain Markdown or CSV in a `product/` folder (or another folder the team chooses), so later skills never ask again for what earlier ones established. See [docs/artifacts.md](docs/artifacts.md).
+
+## Evidence labels
+
+Every claim in every output is labelled: **[Fact]** (verified, with source and date), **[Research]** (a finding from research, with source and date), **[Estimate]** (with the method), **[Assumption]**, **[Hypothesis]** (testable, with how) or **[Unknown]**. The skills never invent market numbers, interviews or experiment results.
+
+## Credits
+
+- *Disciplined Entrepreneurship: 24 Steps to a Successful Startup* (expanded and updated edition) by Bill Aulet (Wiley, 2024)
+- *The Mom Test* by Rob Fitzpatrick (2013)
+- *Good Strategy/Bad Strategy* by Richard Rumelt (Crown Business, 2011)
+- *Testing Business Ideas* by David J. Bland and Alexander Osterwalder (Wiley, 2019)
+- *Obviously Awesome* by April Dunford (Ambient Press, 2019)
+
+The Business Model Canvas and Value Proposition Canvas are by Alexander Osterwalder and Strategyzer. This project is not affiliated with the authors or publishers.

@@ -5,7 +5,7 @@ description: Create, update, apply and review a product strategy as a decision-m
 
 # Product strategy
 
-A strategy is not a list of things to build. It's a small set of choices that lets people at every level decide what to do, and what not to do, without asking. A plan says "build A, B and C by December". A strategy says "this year we win with clinics of 2–10 vets in Spain, through self-serve sign-up, and when convenience for the clinic conflicts with the pet owner's, the owner wins". The plan breaks the first time reality differs; the strategy still guides the next decision.
+A strategy is not a list of things to build. It's a small set of choices that lets people at every level decide what to work on and what to leave aside, without asking. A plan says "build A, B and C by December". A strategy says "this year we win with clinics of 2–10 vets in Spain, through self-serve sign-up, and when convenience for the clinic conflicts with the pet owner's, the owner wins". The plan breaks the first time reality differs; the strategy still guides the next decision.
 
 ## The layers
 | Layer | Answers | Time span | Typical owner |

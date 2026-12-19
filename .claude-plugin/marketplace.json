@@ -1,6 +1,6 @@
 {
   "name": "aminerhanemi-pm-skills",
-  "description": "Reusable, tool-agnostic Claude skills for product management teams",
+  "description": "Reusable, tool-agnostic Claude skills for product management and new product creation",
   "owner": {
     "name": "aminerhanemi"
   },
@@ -9,6 +9,11 @@
       "name": "product-management",
       "source": "./plugins/product-management",
       "description": "Skills for outcome-driven product work: strategy, outcomes, discovery, briefs, prioritization, roadmaps, impact and reviews"
+    },
+    {
+      "name": "product-creation",
+      "source": "./plugins/product-creation",
+      "description": "Zero-to-one product creation: market, customer discovery, strategy, positioning, business model and validation skills with an orchestrator"
     }
   ]
 }

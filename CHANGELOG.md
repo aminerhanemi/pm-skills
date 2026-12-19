@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.1.0 (2026-12-19)
+
+New plugin `product-creation` (zero-to-one product creation, five new source books) with its first skill, `market-segmentation` (Aulet, *Disciplined Entrepreneurship* Steps 0, 1, 1A, 2): segment brainstorm and definition test, segmentation matrix, primary market research, scoring on the eight beachhead questions, one beachhead with runners-up and open questions; template and fictional example. Marketplace lists the new plugin; plugin README with the skill catalog, shared files and evidence labels. (Also rewords one sentence in `product-management`'s `product-strategy`.)
+
 ## product-management 0.11.0 (2026-12-18)
 
 New skill `product-review` (from *Escaping the Build Trap* ch. 1–9 and the appendix, *INSPIRED* ch. 6 and 64–67, *Continuous Discovery Habits* ch. 14), completing the planned set:
