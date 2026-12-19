@@ -1,8 +1,12 @@
 # Changelog
 
+## product-creation 0.12.0 (2026-12-19)
+
+New skill `business-model` (Aulet Steps 15–17 and 19; Business Model Canvas): business model options and fit, a value-based pricing framework with early-adopter terms, LTV as the present value of a customer's gross profit over about five years, CoCA by horizon, the LTV:CoCA comparison (with the 3:1 rule of thumb Aulet relays from David Skok), the nine-block canvas with evidence labels, and desirability/feasibility/viability hypotheses handed to assumption mapping; read-only review mode. `scripts/unit_economics.py` computes LTV, CoCA, ratio and payback for low and high cases and flags unrealistic or unlabelled inputs.
+
 ## product-creation 0.11.0 (2026-12-19)
 
-New skill `customer-acquisition` (Aulet Steps 13, 13A, 18): the process to acquire a paying customer with DMU roles, durations, obstacles and effort per step, the sales cycle range handed to CoCA, windows of opportunity and triggers (including habits), and a short/medium/long-term revenue engine tied to lifetime value.
+New skill `customer-acquisition` (Aulet Steps 13, 13A, 18): a map of how a customer is acquired, with DMU roles, durations, obstacles and effort per step, the sales cycle range handed to CoCA, windows of opportunity and triggers (including habits), and a short/medium/long-term revenue engine tied to lifetime value.
 
 ## product-creation 0.10.0 (2026-12-19)
 

@@ -39,6 +39,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`value-proposition`](plugins/product-creation/skills/value-proposition/SKILL.md) | Maps the persona's full life cycle with the product, sketches a high-level spec, quantifies as-is vs possible on the top priority, and checks coverage and fit with the Value Proposition Canvas; unproven claims go to assumptions. |
 | [`positioning`](plugins/product-creation/skills/positioning/SKILL.md) | Positions the product with Dunford's components and process: alternatives, unique attributes, value themes with proof, who cares a lot, market category (head to head, big fish small pond, new game) and trend; pre-launch positioning is marked as a hypothesis. |
 | [`customer-acquisition`](plugins/product-creation/skills/customer-acquisition/SKILL.md) | Maps how a beachhead customer goes from awareness to payment (DMU roles, durations, obstacles, cost per step), finds windows of opportunity and triggers, and plans the revenue engine from founder-led sales to scalable channels. |
+| [`business-model`](plugins/product-creation/skills/business-model/SKILL.md) | Chooses a business model that fits how customers get value, sets a value-based pricing framework, estimates LTV and CoCA (script), compares them, and lays out a Business Model Canvas whose risky blocks become hypotheses; read-only review mode. |
 
 ## How the product-management skills work together
 
