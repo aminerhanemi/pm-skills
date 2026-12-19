@@ -16,12 +16,12 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 | [`opportunity-solution-tree`](plugins/product-management/skills/opportunity-solution-tree/SKILL.md) | Builds and maintains an opportunity solution tree from the outcome down: experience maps drafted individually then merged, opportunities from interview snapshots with one parent each, choosing one leaf target by comparing siblings (size, market, company, customer), and ideation that keeps three solutions to compare. Reviews existing trees read-only. Writes `product/opportunity-tree.md` and `product/experience-map.md`. | since v0.4.0 |
 | [`assumption-testing`](plugins/product-management/skills/assumption-testing/SKILL.md) | Finds and tests the riskiest assumptions behind a set of solution ideas: value, usability, feasibility, viability and ethical risks; story maps and pre-mortems; ranking by importance and evidence; small tests that simulate a moment and observe behavior with success criteria set first; a catalog of techniques from prototypes and fake doors to Wizard of Oz, concierge and A/B tests. Reviews experiment plans read-only. Writes `product/assumptions.csv` and `product/tests/`. | since v0.5.0 |
 | [`product-brief`](plugins/product-management/skills/product-brief/SKILL.md) | Writes a lean brief instead of a heavy PRD: opportunity assessment (objective, key result, customer problem, target customer), evidence and open risks, a customer letter for large efforts, a story map cut into release slices, and user stories with Given/When/Then acceptance criteria, measurement and rollout. Reviews existing PRDs and stories read-only. Writes `product/briefs/`. | since v0.6.0 |
+| [`backlog-prioritization`](plugins/product-management/skills/backlog-prioritization/SKILL.md) | Orders a backlog by outcome and cost of delay instead of opinion: traces items to outcomes, separates discovery, delivery, health, commitments and requests, ranks delivery work by cost of delay ÷ duration (CD3), protects capacity shares, turns stakeholder requests into problems and explains "not now". Reviews existing backlogs read-only. Writes `product/prioritization.md`. | since v0.7.0 |
 
 Planned, in the order they will be added:
 
 | Skill | Will do |
 |---|---|
-| `backlog-prioritization` | Ranking by outcome and cost of delay; separating discovery work from delivery work |
 | `outcome-roadmap` | Roadmaps by outcome and theme with confidence levels, and commitments where needed |
 | `impact-review` | Measuring what a release changed and deciding what to do next |
 | `discovery-updates` | Showing stakeholders the evidence and decisions behind the work |
@@ -63,6 +63,7 @@ Skills that include a small Python script (standard library only, Python 3.8+) l
 | `opportunity-solution-tree/scripts/ost.py` | Checks an opportunity tree written as an indented list (one outcome root, solutions under opportunities, tests under solutions, one leaf target, about three solutions, no duplicates, vertical chains, disguised solutions or feelings) and draws it as a Mermaid flowchart |
 | `assumption-testing/scripts/assumptions.py` | `map`: ranks assumptions per idea by importance and evidence, highlights shared ones, quadrant view, phrasing and coverage checks. `tests`: checks test plans for success criteria with numbers, participants, verdicts and decisions |
 | `product-brief/scripts/brief_stories.py` | Checks a brief's four assessment answers and its stories (who, benefit, acceptance criteria, vague words, size, a first slice) and exports the stories to a tool-neutral CSV with `--csv` |
+| `backlog-prioritization/scripts/cost_of_delay.py` | Ranks a backlog CSV (from any tracker) by CD3 in money or value × urgency, computes start-by dates for fixed-date items, checks capacity shares and the cut-off, and flags unlinked items, unconverted requests, oversized items and mixed scales |
 
 ## Install
 

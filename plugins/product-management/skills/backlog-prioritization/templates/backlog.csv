@@ -1,0 +1,7 @@
+id,title,kind,serves,value_per_week,value,urgency,profile,duration_weeks,deadline,notes
+B1,Reminders slice 1 (turn on + send + stop when paid),delivery,KR 1.1 / chasing,1200,,,standard,2,,brief: reminders
+B2,Reminders slice 2 (custom schedule),delivery,KR 1.1 / chasing,300,,,standard,2,,
+B3,E-invoicing format required by new regulation,commitment,regulation,,,,fixed-date,4,2027-06-30,legal confirmed scope
+B4,Upgrade payment library (end of support in Q3),health,platform risk,150,,,intangible,1,,
+B5,Test: will clients open a portal link?,discovery,KR 1.1 / chasing,,,,,0.5,,assumption A4
+B6,Custom invoice colors (requested by sales),request,,,,,,1,,underlying need unknown

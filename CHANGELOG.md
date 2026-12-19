@@ -1,5 +1,18 @@
 # Changelog
 
+## product-management 0.7.0 (2026-12-18)
+
+New skill `backlog-prioritization` (from *Escaping the Build Trap* ch. 13 and 19, *Continuous Discovery Habits* ch. 7, *INSPIRED* ch. 22–23):
+
+- Prioritize the problem first (the target opportunity), then the work; trace every item to an outcome, opportunity, commitment or health need.
+- Five kinds of work (discovery, delivery, health, commitment, request), each prioritized its own way, with protected capacity shares.
+- Cost of delay: four kinds of value, urgency profiles (standard, urgent, fixed date, intangible), a qualitative value × urgency fallback, and CD3 ranking.
+- Scoping a release by cost of delay; "done" means the outcome was checked.
+- Turning requests from sales, customers, executives and competitors into problems; saying no well; a request log.
+- Read-only backlog review.
+- Templates: backlog CSV, prioritization record.
+- `scripts/cost_of_delay.py`: ranks by CD3, computes start-by dates for fixed-date items with a buffer, checks capacity shares and the cut-off, and flags unlinked items, unconverted requests, oversized items and mixed estimate scales.
+
 ## product-management 0.6.0 (2026-12-18)
 
 New skill `product-brief` (from *INSPIRED* ch. 6, 35, 36 and 38, *Escaping the Build Trap* ch. 19):
