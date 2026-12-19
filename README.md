@@ -12,12 +12,12 @@ The repository is a Claude Code **plugin marketplace**. Each plugin under `plugi
 |---|---|---|
 | [`product-strategy`](plugins/product-management/skills/product-strategy/SKILL.md) | Writes a product strategy as a decision framework rather than a feature plan: company vision, 1–3 strategic intents, product vision, one focus market at a time, product principles as trade-off rules, product initiatives as problems with business results, portfolio balance. Includes a canvas for brand-new products, a fits/park/doesn't-fit check for requests, and a read-only review. Writes `product/strategy.md`. | since v0.2.0 |
 | [`product-outcomes`](plugins/product-management/skills/product-outcomes/SKILL.md) | Sets, rewrites, negotiates, tracks and reviews the outcomes a product team is accountable for: business vs product outcomes vs traction metrics, turning "build X by June" into a measurable behavior change, AARRR and HEART metrics, leading indicators, guardrails, learning vs performance goals, OKRs and commitments. Writes `product/outcomes.md`, includes a linter for it, and reviews existing goals read-only. | since v0.1.0 |
+| [`customer-interviews`](plugins/product-management/skills/customer-interviews/SKILL.md) | Plans, recruits for, runs and synthesizes weekly story-based interviews that reveal needs, pain points and desires from real past behavior: research vs interview questions, excavating the story, automated recruiting, team interviewing, one snapshot per interview, problem sizing, and a B2B reference-customer program. Reviews guides and notes read-only. Writes `product/interviews/`. | since v0.3.0 |
 
 Planned, in the order they will be added:
 
 | Skill | Will do |
 |---|---|
-| `customer-interviews` | Recruiting, story-based interviews, interview snapshots, reference-customer programs for B2B |
 | `opportunity-solution-tree` | Experience maps, the opportunity tree, comparing opportunities, ideation |
 | `assumption-testing` | Story maps, assumptions by type, choosing and running small tests with success criteria set first |
 | `product-brief` | Lean brief: opportunity assessment, customer letter, story map and user stories |
@@ -42,7 +42,7 @@ discovery-updates and product-review work across all of them
 product/
   strategy.md             ← product-strategy          (available)
   outcomes.md             ← product-outcomes          (available)
-  interviews/             ← customer-interviews
+  interviews/             ← customer-interviews       (available)
   opportunity-tree.md     ← opportunity-solution-tree
   assumptions.csv, tests/ ← assumption-testing
   briefs/                 ← product-brief
@@ -59,6 +59,7 @@ Skills that include a small Python script (standard library only, Python 3.8+) l
 | Script | Does |
 |---|---|
 | `product-outcomes/scripts/outcomes_lint.py` | Checks an outcomes file: period, metric definitions, baselines, targets, learning goals with a review date, guardrails, output verbs, too many goals, dated commitments. `--json` for tools; exit code 1 on errors |
+| `customer-interviews/scripts/snapshots.py` | Tallies tagged opportunities across interview snapshots by segment and date, flags untagged opportunities and solutions written as needs, and lists weeks without interviews. `--since`, `--segment`, `--json` |
 
 ## Install
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## product-management 0.3.0 (2026-12-18)
+
+New skill `customer-interviews` (from *Continuous Discovery Habits* ch. 5, *INSPIRED* ch. 39 and 41, *Escaping the Build Trap* ch. 17):
+
+- Story-based interviewing: research questions vs interview questions, choosing the scope of the story, prompts for excavating it, turning generalizations and feature requests back into real behavior and needs.
+- Weekly cadence with automated recruiting: in-product prompts, triggers for customer-facing colleagues, panels for hard-to-reach customers, landing pages for new products; screening, scripts, incentives, privacy.
+- Interviewing as a team, and one snapshot per interview with opportunities tagged consistently.
+- Validating and sizing a problem by combining interviews with surveys, product data and support or sales signals.
+- Reference-customer program for B2B and large efforts, with variations for platforms, internal tools and consumer products.
+- Read-only review of interview guides and notes.
+- Templates: snapshot, interview guide, recruiting plan.
+- `scripts/snapshots.py`: tallies opportunity tags across snapshots by segment and date, flags untagged opportunities, solutions written as needs and weeks without interviews.
+
 ## product-management 0.2.0 (2026-12-18)
 
 New skill `product-strategy` (from *Escaping the Build Trap* ch. 10–14, *INSPIRED* ch. 24–27 and 37):
