@@ -37,6 +37,7 @@ From idea to validated first product, coordinated by `product-creation-orchestra
 | [`strategy-kernel`](plugins/product-creation/skills/strategy-kernel/SKILL.md) | Writes or reviews a strategy with Rumelt's kernel (diagnosis of the crux, guiding policy with what it rules out, coherent actions, proximate objectives) and checks for the hallmarks of bad strategy; review mode is read-only. |
 | [`advantage-analysis`](plugins/product-creation/skills/advantage-analysis/SKILL.md) | Defines the startup's Core (Aulet) and inventories Rumelt's sources of power and isolating mechanisms, tests whether the advantage is real and sustainable, and plans how to deepen it; names the gaps honestly. |
 | [`value-proposition`](plugins/product-creation/skills/value-proposition/SKILL.md) | Maps the persona's full life cycle with the product, sketches a high-level spec, quantifies as-is vs possible on the top priority, and checks coverage and fit with the Value Proposition Canvas; unproven claims go to assumptions. |
+| [`positioning`](plugins/product-creation/skills/positioning/SKILL.md) | Positions the product with Dunford's components and process: alternatives, unique attributes, value themes with proof, who cares a lot, market category (head to head, big fish small pond, new game) and trend; pre-launch positioning is marked as a hypothesis. |
 
 ## How the product-management skills work together
 

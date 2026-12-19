@@ -1,5 +1,9 @@
 # Changelog
 
+## product-creation 0.10.0 (2026-12-19)
+
+New skill `positioning` (Dunford, *Obviously Awesome*): positioning as context, the five components plus trends, her ten-step process in sequence, the three market frame styles (head to head, big fish in a small pond, create a new game), a positioning canvas and statement, claims needing proof handed to experiments, and a pre-launch adaptation that marks positioning as a hypothesis; fictional example.
+
 ## product-creation 0.9.0 (2026-12-19)
 
 New skill `value-proposition` (Aulet Steps 6–8; Value Proposition Canvas): full life cycle use case, a high-level product specification tested with customers, the as-is vs possible state quantified on the persona's top priority, the canvas (jobs, pains, gains; products and services, pain relievers, gain creators), problem-solution, product-market and business-model fit, and unproven claims handed to assumption mapping; explains how the two methods differ.
